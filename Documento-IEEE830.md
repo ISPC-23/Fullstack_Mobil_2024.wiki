@@ -10,37 +10,28 @@ Proyecto: Sitio de E-commerce para bicicletería "Tienda Full"
 
 |  Fecha  | Revisión | Autor | Verificado dep. Calidad |
 |---------|----------|-------|-------------------------| 
-| 16/04/24 |  1.0.0   | Barletta, Blasiche, Cabrera, Caminos, Castillo, Krenn, Liendo, Gillini | ✔️ | 
+| 16/04/24 |  1.0.0   | Barletta, Blasiche, Beltramone, Cabrera, Castillo, Krenn, Liendo, Gillini | ✔️ | 
 
 ## 1. Introducción
 
-Este documento es una Especificación de Requisitos de Software (ERS) para el Sistema de información para la gestión de stock y ventas de un ecommerce (TIenda Full). Esta especificación se ha estructurado basándose en las directrices dadas por el estándar IEEE Práctica Recomendada para Especificaciones de Requisitos Software ANSI/IEEE 830, 1998.
+Este documento es una Especificación de Requisitos de Software (ERS) para el Sistema de información para la app mobile de un ecommerce de bicicletas (Tienda Full). Esta especificación se ha estructurado basándose en las directrices dadas por el estándar IEEE Práctica Recomendada para Especificaciones de Requisitos Software ANSI/IEEE 830, 1998.
 
 ### 1.1 Propósito
 
-El presente documento tiene como propósito definir las especificaciones funcionales para el desarrollo de un sistema web e-commerce que permitirá al administrador tener conocimiento de cuales son los pedidos, acceder al historial de ventas, dar de alta productos, editarlos o borrarlos. A su vez permitirá al usuario registrarse en el sitio, navegar por un catálogo, seleccionar productos para realizar el pedido y elegir la forma de pago.
+El presente documento tiene como propósito definir las especificaciones funcionales para el desarrollo de un sistema web e-commerce que permitirá al usuario registrarse en el sitio, navegar por un catálogo, seleccionar productos para realizar el pedido.
 
 ### 1.2 Alcance
 
 **Inclusiones en el Alcance**:
 
-1. **Gestión de Stock**:
-   - El sistema permitirá a los administradores agregar nuevos productos al catálogo.
-   - Los administradores podrán editar la información de productos existentes, como nombre, descripción, precio y cantidad en stock.
-   - Se proporcionará una interfaz para eliminar productos del catálogo si es necesario.
-
-2. **Gestión de compras**:
-   - El sistema registrará y mostrará un historial de compras para el usuario, incluyendo detalles de productos vendidos y fechas de transacción.
-
-3. **Gestión de Pedidos**:
+1. **Gestión de Pedidos**:
    - Los usuarios podrán navegar por el catálogo de productos y agregar productos a su carrito de compras.
-   - Los usuarios podrán realizar pedidos seleccionando productos del carrito y proporcionando información de envío.
-   - Se implementará un sistema de seguimiento de pedidos para que los usuarios puedan rastrear el estado de sus compras.
+   - Los usuarios podrán generar pedidos seleccionando productos del carrito.
+   - Una vez seleccionados todos los artículos, puede generar la compra
 
-4. **Gestión de Usuarios**:
+2. **Gestión de Usuarios**:
    - Los usuarios podrán registrarse en el sitio proporcionando información básica.
    - Se permitirá a los usuarios iniciar sesión en sus cuentas.
-   - La plataforma mantendrá perfiles de usuario para personalizar la experiencia de compra.
 
 **Exclusiones del Alcance**:
 
@@ -49,6 +40,10 @@ El presente documento tiene como propósito definir las especificaciones funcion
 
 2. **Integración de terceros**:
    - La integración de sistemas externos o pasarelas de pago de terceros no está incluida en esta fase del proyecto.
+
+3. **Gestión de stock**
+   - La app será un catálogo vía app para que el usuario pueda realizar compra, no se incluye un módulo para administrar. 
+   - Esta gestión se realizará desde otra aplicación web (desarrollada el cuatrimestre pasado) donde el admin podrá a través de un panel hacer el ABM
 
 ### 1.3 Personal involucrado
 
@@ -70,6 +65,13 @@ El presente documento tiene como propósito definir las especificaciones funcion
       <td>Diseño y programación</td>
       <td>ferbarletta@gmail.com</td>
     </tr>
+<tr>
+      <td>Beltramone Mateo</td>
+      <td>Desarrolladora</td>
+      <td>Estudiante</td>
+      <td>Diseño y programación</td>
+      <td>mateobeltramone2000@gmail.com</td>
+    </tr>
     <tr>
       <td>Blasiche Andrés</td>
       <td>Desarrollador</td>
@@ -83,13 +85,6 @@ El presente documento tiene como propósito definir las especificaciones funcion
       <td>Estudiante</td>
       <td>Diseño y programación</td>
       <td>verosolc.30@gmail.com</td>
-    </tr>
-    <tr>
-      <td>Caminos Diego</td>
-      <td>Desarrollador</td>
-      <td>Estudiante</td>
-      <td>Diseño y programación</td>
-      <td>diegocaminos2008@gmail.com</td>
     </tr>
     <tr>
       <td>Castillo Fernanda</td>
@@ -171,7 +166,7 @@ El presente documento tiene como propósito definir las especificaciones funcion
 
 ### 1.6 Resumen
 
-Este documento se divide en varias secciones para proporcionar una comprensión completa de la Especificación de Requisitos de Software (ERS) para el proyecto del "Sitio de E-commerce para bicicletería 'Tienda Full'". A continuación, se presenta un resumen breve de las secciones principales:
+Este documento se divide en varias secciones para proporcionar una comprensión completa de la Especificación de Requisitos de Software (ERS) para el proyecto del "Aplicación móvil 'Tienda Full'". A continuación, se presenta un resumen breve de las secciones principales:
 
 - **Sección 1: Introducción**: Esta sección proporciona una visión general del proyecto y su propósito. También se establecen las bases y la estructura del documento en conformidad con el estándar IEEE 830.
 
@@ -183,22 +178,19 @@ Este documento se divide en varias secciones para proporcionar una comprensión 
 
 ### 2.1 Perspectiva del producto
 
-El sistema "Tienda Full" será un producto diseñado para operar en entornos web, lo que garantizará su acceso y utilización de manera rápida y eficaz a través de navegadores web convencionales. Esto permite a los administradores y usuarios acceder a las funcionalidades del sistema desde cualquier lugar con conexión a Internet, sin necesidad de instalar software adicional en sus dispositivos.
+El sistema "Tienda Full" será un producto diseñado para operar entorno nativo/mobile, lo que garantizará su acceso y utilización de manera rápida y eficaz a través de una apk nativa para equipos que usen el SO Android en versiones 5.0 o superiores.
 
 ### 2.2 Características de los usuarios
 
 |  Tipo de usuario  | Formación | Actividades | 
 |-------------------|-----------|-------------| 
-| Administrador     | Manejo de herramientas informáticas | Administración del sistema, CRUD de productos |
-| Cliente           | MUso de entornos web | Visualización del catálogo, elección de productos, comprar de los mismos, revisar compras, etc. |
+| Cliente           | Uso de apps | Visualización del catálogo, elección de productos, comprar de los mismos, etc. |
 
 ### 2.3 Restricciones
 
-- Lenguajes y tecnologías en uso: Angular, Bootstrap, TypeScript, Python, Django y MySQL.
+- Lenguajes y tecnologías en uso: Java, XML, Android Studio.
 
-- El sistema se diseñará según el modelo cliente/servidor.
-
-- Optimizado para funcionar en navegadores web modernos como Google Chrome, Mozilla Firefox, Safari y Microsoft Edge. La compatibilidad con versiones antiguas de estos navegadores puede estar limitada.
+- Optimizado para funcionar en dispositivos móviles que instalen la APK y cuenten con el sistema operativo **Android** en su versión 5.0 o superior. La compatibilidad con versiones antiguas puede estar limitada.
 
 -  La utilización efectiva del sistema requiere una conexión a Internet estable. La falta de conexión puede afectar la capacidad de los usuarios para acceder y utilizar las funcionalidades del sistema.
 
@@ -207,7 +199,7 @@ El sistema "Tienda Full" será un producto diseñado para operar en entornos web
 ### 3.1 Product Backlog
 
 [Acceso al product backlog + historias de usuario](
-https://docs.google.com/spreadsheets/d/1hYe_4MCet5VZSsePLaZaCriaig4JzFWn/edit?usp=sharing&ouid=101591137978457647779&rtpof=true&sd=true
+https://docs.google.com/spreadsheets/d/1eZyrNyid9IYC4XNdslFosN1I9vQATA-b/edit?usp=sharing&ouid=101591137978457647779&rtpof=true&sd=true
 )
 
 ### 3.2 Sprints
@@ -228,7 +220,7 @@ https://docs.google.com/spreadsheets/d/1hYe_4MCet5VZSsePLaZaCriaig4JzFWn/edit?us
     </tr>
     <tr>
       <td>Calendario</td>
-      <td>Cierre semana 28/4</td>
+      <td>Cierre semana 29/8</td>
     </tr>
     <tr>
       <td>Inconvenientes: </td>
@@ -245,7 +237,7 @@ https://docs.google.com/spreadsheets/d/1hYe_4MCet5VZSsePLaZaCriaig4JzFWn/edit?us
     </tr>
     <tr>
       <td>Sprint Backlog</td>
-      <td><a href="https://docs.google.com/spreadsheets/d/1F94oPeTyEoYGrL-SKh3XlzLIwx738sZD/edit?usp=sharing&ouid=101591137978457647779&rtpof=true&sd=true" target="_blank">Acceso al sprint backlog</a></td>
+      <td><a href="https://docs.google.com/spreadsheets/d/14bRMG2Ettj0OMCbdOU2EpTfc3blpsShU/edit?usp=sharing&ouid=101591137978457647779&rtpof=true&sd=true" target="_blank">Acceso al sprint backlog</a></td>
     </tr>
     <tr>
       <td>Responsabilidades </td>
@@ -270,7 +262,7 @@ https://docs.google.com/spreadsheets/d/1hYe_4MCet5VZSsePLaZaCriaig4JzFWn/edit?us
     </tr>
     <tr>
       <td>Sprint Backlog</td>
-      <td><a href="https://docs.google.com/spreadsheets/d/1aK4WVwiQlGjV2cPHMDdrkwTy5AwSZGXX/edit?usp=sharing&ouid=101591137978457647779&rtpof=true&sd=true" target="_blank">Acceso al sprint backlog</a></td>
+      <td><a href="https://docs.google.com/spreadsheets/d/1HL2zmvWxrFWz5F3-oNMM-JK1yyR_lcYs/edit?usp=sharing&ouid=101591137978457647779&rtpof=true&sd=true" target="_blank">Acceso al sprint backlog</a></td>
     </tr>
     <tr>
       <td>Responsabilidades </td>
