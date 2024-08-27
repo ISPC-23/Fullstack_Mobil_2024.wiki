@@ -245,7 +245,7 @@ https://docs.google.com/spreadsheets/d/1eZyrNyid9IYC4XNdslFosN1I9vQATA-b/edit?us
     </tr>
     <tr>
       <td>Calendario</td>
-      <td>Cierre semana 13/5</td>
+      <td>Cierre semana 18/09</td>
     </tr>
     <tr>
       <td>Inconvenientes: </td>
@@ -270,7 +270,7 @@ https://docs.google.com/spreadsheets/d/1eZyrNyid9IYC4XNdslFosN1I9vQATA-b/edit?us
     </tr>
     <tr>
       <td>Calendario</td>
-      <td>Cierre semana 3/6</td>
+      <td>Cierre semana 23/10</td>
     </tr>
     <tr>
       <td>Inconvenientes: </td>
