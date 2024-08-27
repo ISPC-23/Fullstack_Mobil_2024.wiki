@@ -67,7 +67,7 @@ El presente documento tiene como propósito definir las especificaciones funcion
     </tr>
 <tr>
       <td>Beltramone Mateo</td>
-      <td>Desarrolladora</td>
+      <td>Desarrollador</td>
       <td>Estudiante</td>
       <td>Diseño y programación</td>
       <td>mateobeltramone2000@gmail.com</td>
