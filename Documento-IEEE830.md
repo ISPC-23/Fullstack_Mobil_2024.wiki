@@ -1,6 +1,6 @@
 # Especificación de requisitos de software
 
-Proyecto: Sitio de E-commerce para bicicletería "Tienda Full"
+Proyecto: Aplicación mobile de E-commerce para bicicletería "Tienda Full"
 
 2024
 
@@ -188,21 +188,58 @@ El sistema "Tienda Full" será un producto diseñado para operar entorno nativo/
 
 ### 2.3 Restricciones
 
-- Lenguajes y tecnologías en uso: Java, XML, Android Studio.
+- **Lenguajes y tecnologías**:
+  - Java
+  - XML
+  - Android Studio.
 
-- Optimizado para funcionar en dispositivos móviles que instalen la APK y cuenten con el sistema operativo **Android** en su versión 5.0 o superior. La compatibilidad con versiones antiguas puede estar limitada.
+- **Versión de software**:
+  - Optimizado para funcionar en dispositivos móviles que instalen la APK y cuenten con el sistema operativo **Android** en su versión 5.0 o superior.
+  - La compatibilidad con versiones antiguas puede estar limitada.
 
--  La utilización efectiva del sistema requiere una conexión a Internet estable. La falta de conexión puede afectar la capacidad de los usuarios para acceder y utilizar las funcionalidades del sistema.
+- **Seguridad de la Información**:
+  - La aplicación cumple con las mejores prácticas de seguridad para proteger los datos personales y de pago de los usuarios.
+  - Implementa protocolos de encriptación para el almacenamiento y transmisión de datos sensibles.
+  - Autenticación segura: Los usuarios podrán acceder a sus cuentas mediante credenciales seguras, como contraseñas fuertes y, opcionalmente, autenticación de dos factores (2FA).
+
+- **Cumplimiento Legal**:
+  - La aplicación cumple con las normativas locales de protección de datos, como la Ley de Protección de Datos Personales en Argentina.
+
+- **Rendimiento**:
+  - La aplicación puede manejar hasta 1000 usuarios concurrentes sin degradación del rendimiento.
+  - Tiempo de carga de las páginas del catálogo y carrito de compras no superior a 3 segundos en una conexión promedio.
 
 ## 3. Requisitos específicos
 
-### 3.1 Product Backlog
+### 3.1 Requisitos No Funcionales
+
+1. **Rendimiento**:
+   - **Capacidad de respuesta**: El sistema debe responder a cualquier interacción del usuario en menos de 2 segundos.
+   - **Escalabilidad**: El sistema debe ser capaz de escalar horizontalmente para soportar incrementos en la carga de usuarios.
+
+2. **Seguridad**:
+   - **Autenticación**: Los usuarios deberán autenticarse mediante un sistema seguro y eficiente, con soporte para recuperación de contraseñas.
+   - **Autorización**: Solo los usuarios autenticados podrán realizar compras.
+   - **Protección contra ataques**: El sistema debe ser resistente a ataques comunes como inyecciones SQL, XSS (Cross-Site Scripting), y CSRF (Cross-Site Request Forgery).
+
+3. **Usabilidad**:
+   - **Interfaz intuitiva**: La interfaz de usuario debe ser intuitiva y fácil de usar, con un diseño adaptado a dispositivos móviles.
+   - **Accesibilidad**: La aplicación debe cumplir con las pautas de accesibilidad para garantizar su uso por personas con discapacidades.
+
+4. **Compatibilidad**:
+   - **Sistemas Operativos**: La aplicación es compatible con Android versión 5.0 y superiores.
+
+5. **Mantenimiento**:
+   - **Documentación**: El código del sistema debe estar bien documentado para facilitar el mantenimiento y futuras actualizaciones.
+   - **Modularidad**: El diseño del sistema debe permitir la adición de nuevas funcionalidades con un mínimo impacto en el código existente.
+
+### 3.2 Product Backlog
 
 [Acceso al product backlog + historias de usuario](
 https://docs.google.com/spreadsheets/d/1eZyrNyid9IYC4XNdslFosN1I9vQATA-b/edit?usp=sharing&ouid=101591137978457647779&rtpof=true&sd=true
 )
 
-### 3.2 Sprints
+### 3.3 Sprints
 
 <table>
   <tbody>
