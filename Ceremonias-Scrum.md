@@ -4,7 +4,7 @@
 
 ### Planning
 
-**_Fecha_**: xx/xx/xxxx
+**_Fecha_**: 27/08/2024
 
 **_Participa el total de los integrantes_**
 
