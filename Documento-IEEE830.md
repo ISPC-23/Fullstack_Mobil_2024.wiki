@@ -10,7 +10,7 @@ Proyecto: Aplicación mobile de E-commerce para bicicletería "Tienda Full"
 
 |  Fecha  | Revisión | Autor | Verificado dep. Calidad |
 |---------|----------|-------|-------------------------| 
-| 16/04/24 |  1.0.0   | Barletta, Blasiche, Beltramone, Cabrera, Castillo, Krenn, Liendo, Gillini | ✔️ | 
+| 27/08/24 |  1.0.0   | Barletta, Blasiche, Beltramone, Cabrera, Castillo, Krenn, Liendo, Gillini | ✔️ | 
 
 ## 1. Introducción
 
@@ -27,7 +27,7 @@ El presente documento tiene como propósito definir las especificaciones funcion
 1. **Gestión de Pedidos**:
    - Los usuarios podrán navegar por el catálogo de productos y agregar productos a su carrito de compras.
    - Los usuarios podrán generar pedidos seleccionando productos del carrito.
-   - Una vez seleccionados todos los artículos, puede generar la compra
+   - Una vez seleccionados todos los artículos, el usuario podrá generar la compra
 
 2. **Gestión de Usuarios**:
    - Los usuarios podrán registrarse en el sitio proporcionando información básica.
