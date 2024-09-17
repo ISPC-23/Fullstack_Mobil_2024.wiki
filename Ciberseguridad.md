@@ -1,4 +1,4 @@
-# Plan de Seguridad.
+# Plan de Seguridad / Justificación JWT
 
 1. Políticas de Autenticación y Control de Acceso
 Política: Implementación de Autenticación JWT con Autenticación Multifactor (MFA)
