@@ -49,3 +49,29 @@
 - Evaluamos el rendimiento del equipo durante el sprint, identificando los aspectos que funcionaron correctamente y aquellos que pueden mejorarse. Se comentó que el equipo distribuyó adecuadamente las tareas. 
 - Discutimos posibles mejoras en la comunicación para la asignación de tareas.
 
+*******
+
+## Sprint 1
+
+### Planning
+
+**_Fecha_**: 27/08/2024
+
+**_Participa el total de los integrantes_**
+
+
+***
+
+### Review
+
+**_Fecha_**: xx/xx/xxxx
+
+**_Participa el total de los integrantes_**
+
+***
+
+### Retrospective
+
+**_Fecha_**: xx/xx/xxxx
+
+**_Participa el total de los integrantes_**
