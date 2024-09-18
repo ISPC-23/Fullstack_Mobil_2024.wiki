@@ -1,34 +1,78 @@
 # **Plan de Seguridad / Política de Autenticación y Control de Acceso**
 
-La presente política de seguridad tiene como objetivo establecer las medidas y procedimientos necesarios para garantizar la protección de los datos personales de nuestros usuarios, en cumplimiento con la Ley de Protección de Datos Personales nro 25.326. Desde Tienda Full Nos comprometemos a salvaguardar la privacidad y seguridad de la información que nuestros usuarios nos confian.
+## 1. Plan de Seguridad
 
-**1. Objetivo:** Esta política tiene como objetivo establecer los procedimientos y mecanismos de seguridad para garantizar la autenticación de usuarios, proteger la integridad y confidencialidad de los datos personales, y cumplir con los requisitos de la Ley 25.326 de Protección de Datos Personales. En nuestra app el usuario debe completar un registro con datos personales, los cuales queremos garantizarles que estarán protegidos. 
+### **1.1 Objetivo:**
+Establecer medidas y procedimientos de seguridad para proteger los datos de los usuarios y prevenir vulnerabilidades, en cumplimiento con la Ley de Protección de Datos Personales nro. 25.326.
 
-**2. Alcance:** Esta política se aplica a todos los usuarios de la app Tienda Full
+### **1.2 Políticas de Seguridad**
 
-**3. Métodos de Autenticación:**
+- **Cifrado de Datos (HTTPS):**  
+  Todo tráfico entre la aplicación y el servidor debe realizarse a través de HTTPS para prevenir ataques de **Man-in-the-Middle (MITM)**. Esto asegura que los datos sensibles, como credenciales de usuario, se transmitan de manera segura.
 
--Autenticación basada en JWT con MFA: Se utilizarán JSON Web Tokens (JWT) para autenticar a los usuarios, combinados con un factor de autenticación multifactor (MFA). Los JWT serán firmados digitalmente para garantizar su integridad y autenticidad.
+- **Almacenamiento Seguro de Contraseñas (Hashing):**  
+  Las contraseñas se almacenarán en la base de datos utilizando un algoritmo de hash seguro proporcionado por **Django Rest Framework** a través del método `create` de su serializer, lo que dificulta el robo de credenciales incluso si se compromete la base de datos.
 
--Contraseñas: Las contraseñas se almacenarán utilizando algoritmos de hash seguros (bcrypt) y se requerirá un mínimo de 12 caracteres, incluyendo mayúsculas, minúsculas, números y símbolos.
+- **Política de Contraseñas Fuertes:**  
+  Se requerirá una contraseña con un mínimo de 8 caracteres, incluyendo mayúsculas, minúsculas, números y símbolos. Esto previene ataques de **fuerza bruta** y **diccionario**.
 
-**4. Gestión de Datos Personales:**
+- **Protección contra Ataques de Inyección (SQLi/XSS):**  
+  Validar y sanear todas las entradas de usuario, especialmente en campos que puedan ser utilizados en consultas SQL o renderizados en el frontend, para evitar vulnerabilidades de **inyección SQL** o **cross-site scripting (XSS)**.
 
-Recopilación: Se recopilarán los siguientes datos personales: nombre completo, correo electrónico, DNI, teléfono y contraseña (en forma hash). 
-Finalidad: Los datos personales se utilizarán exclusivamente para:
-# Authenticar a los usuarios.
-# Personalizar la experiencia del usuario.
-# Cumplir con obligaciones legales.
-Acceso: Los usuarios podrán acceder a sus datos personales y solicitar su rectificación o eliminación a través del envío de un correo electrónico a nuestra empresa, solicitando la baja de la app.
-Seguridad: Se implementarán las siguientes medidas de seguridad:
-MFA: -Al iniciar sesión por primera vez desde un nuevo dispositivo o después de un período de inactividad, se solicitara al usuario que introduzca un código de verificación enviado a su correo electrónico o generado por una aplicación de autenticación (como Google Authenticator).
-Este código adicional proporciona una capa extra de seguridad y dificulta los ataques de fuerza bruta.
+- **Gestión de Sesiones Segura:**  
+  Implementar sesiones con tiempos de expiración definidos y regeneración de tokens al autenticarse. Esto previene el **hijacking** de sesiones y reduce la ventana de oportunidad de un atacante.
 
-**5. Encargados del Tratamiento:**
-En Tienda Full no contrataremos a terceros para el tratamiento de los datos personales, sino que nos especializaremos en todo lo mencionado para brindarles a nuestros clientes confianza y tranquilidad. 
+### **1.3 Acceso a Datos Personales y Medidas de Seguridad**
 
-**7. Evaluación y Revisión:**
+- **Acceso:**  
+  Los usuarios podrán acceder a sus datos personales y solicitar su rectificación o eliminación enviando un correo electrónico a nuestra empresa, solicitando la baja de la app.
 
-Esta política será revisada y actualizada periódicamente para garantizar su adecuación a la normativa vigente en cuanto a la protección de datos y a los cambios en el entorno tecnológico.
+- **Seguridad:**  
+  Se implementará la **Autenticación Multifactor (MFA)** para reforzar la seguridad de los usuarios.  
+  - Al iniciar sesión desde un nuevo dispositivo o tras un período de inactividad, se requerirá un código de verificación enviado por correo electrónico o generado por una app de autenticación como **Google Authenticator**.  
+  - Esta medida proporciona una capa adicional de seguridad y dificulta los ataques de **fuerza bruta**.
 
+### **1.4 Prevención de Vulnerabilidades y Ataques**
 
+Cada política mencionada está orientada a prevenir vulnerabilidades específicas:
+
+- **HTTPS:** Previene ataques de MITM y protege la confidencialidad e integridad de los datos en tránsito.
+- **Hashing de Contraseñas:** Protege contra brechas de datos, ya que incluso si las credenciales son comprometidas, las contraseñas no serán legibles.
+- **Contraseñas Fuertes:** Dificulta los intentos de fuerza bruta.
+- **Protección SQLi/XSS:** Minimiza el riesgo de inyecciones que comprometan la base de datos o el frontend.
+
+### **1.5 Encargados del Tratamiento de Datos**
+
+En **Tienda Full**, no se contratarán terceros para el tratamiento de los datos personales. Todo el proceso de gestión y protección de datos será llevado a cabo internamente para garantizar la máxima confianza y seguridad a nuestros clientes.
+
+### **1.6 Auditorías y Revisión de Políticas**
+
+El plan de seguridad será revisado periódicamente para adaptarse a nuevas amenazas y cumplir con cambios regulatorios, garantizando así que siempre esté en línea con las normativas vigentes.
+
+---
+
+## 2. Diseño de Autenticación
+
+### **2.1 Elección de Autenticación: JWT vs. Auth0**
+
+**Autenticación con JWT (JSON Web Token):**  
+Se ha optado por **JWT** debido a su capacidad para proporcionar autenticación ligera y escalable, especialmente en aplicaciones móviles y distribuidas. Los tokens contienen toda la información necesaria (payload) para verificar la identidad del usuario, eliminando la necesidad de mantener el estado del servidor.
+
+  **Ventajas de JWT:**
+  - Escalabilidad en aplicaciones distribuidas (API, microservicios).
+  - Almacena el estado en el cliente, lo que reduce la carga en el servidor.
+  - Fácil implementación en entornos modernos de desarrollo (compatibilidad con frameworks).
+
+  **Vulnerabilidades prevenidas:**
+  - Los **JWT firmados digitalmente** previenen la manipulación de tokens por parte de atacantes.
+  - Configurado con un tiempo de expiración adecuado, reduce la exposición al **hijacking** de tokens.
+
+### **2.2 Fundamentación de la Elección**
+
+Se selecciona **JWT** debido a la flexibilidad y control que ofrece en aplicaciones móviles como Tienda Full. La capacidad de integrarlo fácilmente con la **API de Django** y manejar la autenticación del lado del cliente permite mantener el proyecto bajo control interno. 
+
+En el futuro, si se requiere una solución más robusta de gestión de usuarios sin inversión en infraestructura interna, **Auth0** se considerará una alternativa viable, especialmente por su facilidad de integración con **MFA** y otros servicios de autenticación.
+
+---
+
+Este documento será revisado y actualizado periódicamente para garantizar su adecuación a la normativa vigente en cuanto a la protección de datos y la seguridad de la información.
