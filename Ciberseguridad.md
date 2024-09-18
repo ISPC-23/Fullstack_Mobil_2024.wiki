@@ -14,7 +14,7 @@ La presente política de seguridad tiene como objetivo establecer las medidas y 
 
 **4. Gestión de Datos Personales:**
 
-Recopilación: Se recopilarán los siguientes datos personales: nombre completo, correo electrónico, DNI, teléfono y contraseña (en forma hash. 
+Recopilación: Se recopilarán los siguientes datos personales: nombre completo, correo electrónico, DNI, teléfono y contraseña (en forma hash). 
 Finalidad: Los datos personales se utilizarán exclusivamente para:
 # Authenticar a los usuarios.
 # Personalizar la experiencia del usuario.
