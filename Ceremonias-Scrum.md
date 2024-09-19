@@ -58,7 +58,32 @@
 **_Fecha_**: 30/08/2024
 
 **_Participa el total de los integrantes_**
-
+**_Backend_**:
+- Modelo Relacional: Se discutió la necesidad de revisar el modelo relacional de la base de datos, haciendo ajustes si es necesario.
+- APIs en Django: Se evaluó la posibilidad de modificar las APIs previamente desarrolladas en Django para responder a los nuevos requerimientos de la aplicación móvil. Las modificaciones se realizarán solo si es necesario.
+**_Frontend_**:
+- Navegabilidad: El equipo de frontend deberá presentar las Activities que permitan la navegación entre pantallas, aunque aún no cuenten con funcionalidad implementada.
+- Pantalla de Contacto: Se añadirá una pantalla de contacto como parte del diseño.
+- Evidencia Sprint 1: Para facilitar la revisión de la navegabilidad de la aplicación, se acordó crear un video breve (menos de 5 minutos) donde se muestre el recorrido de las pantallas. Además, se capturarán los print screens de las Activities en el ANEXO II del documento IEEE830.
+**_Testeador de Software_**:
+- Casos de Prueba: Cada integrante del equipo deberá planificar dos casos de prueba relacionados con la app a desarrollar. Estos casos de prueba se documentarán utilizando la plantilla Test Case del bloque, siguiendo los criterios de aceptación de las historias de usuario.
+- Documentación de Testing: Se creará una nueva página en la WIKI, denominada "Testing", donde se registrarán los casos de prueba. Se discutió la opción de usar un archivo md o vincular un Google Docs o Google Sheets.
+**_Ciberseguridad_**:
+- Plan de Seguridad: Se deberá diseñar un plan de seguridad que detalle las políticas a implementar, fundamentado en buenas prácticas. Cada política se debe justificar con base en las vulnerabilidades o ataques que previenen.
+- Autenticación: Se evaluarán dos opciones para la autenticación (Auth0 o JWT) y se fundamentará la elección en función de las necesidades del proyecto.
+- Publicación en la WIKI: Ambos puntos (plan de seguridad y autenticación) deberán ser documentados en la WIKI del proyecto.
+**_Gestión de Proyecto_**:
+- Merge a la Rama Main: Se acordó que las versiones estables del proyecto se integrarán en la rama main siguiendo el esquema de branching propuesto. Esta rama será la utilizada para las versiones listas para producción.
+- Esquema de Branching: Se mantendrá el uso de las ramas obligatorias (main, develop, y release). Se puede optar por definir ramas adicionales por desarrollador o funcionalidad si se considera necesario.
+Documento IEEE830: Este documento debe ser mantenido actualizado con todos los cambios y entregables del proyecto.
+- Registro de Ceremonias: Las ceremonias realizadas durante el sprint deberán ser documentadas apropiadamente y publicadas en la WIKI.
+Kanban y Milestones: Se revisará y actualizará el Kanban, los milestones y los issues en función del avance del sprint.
+2. Distribución de Tareas para el Sprint:
+Backend: [Nombre del responsable] se encargará de la revisión y actualización del modelo relacional, y de ajustar las APIs en Django si es necesario.
+Frontend: [Nombre del responsable] creará las Activities de la aplicación, incluyendo la pantalla de contacto. También se encargará de generar el video para la revisión de navegabilidad.
+Testing: Cada integrante [Nombres] planificará y documentará sus dos casos de prueba.
+Ciberseguridad: [Nombre del responsable] desarrollará el plan de seguridad y definirá el método de autenticación.
+Gestión de Proyecto: [Nombre del responsable] se encargará de gestionar el merge en la rama main y de mantener actualizada la documentación del proyecto.
 
 ***
 
