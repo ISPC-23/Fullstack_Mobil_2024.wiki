@@ -59,11 +59,10 @@
 
 **_Participa el total de los integrantes_**
 
-***  Revisión de los Requerimientos
-Backend:
-Modelo Relacional: Se discutió la necesidad de revisar el modelo relacional de la base de datos, haciendo ajustes si es necesario.
-Script de la Base de Datos: Se acordó la actualización del script de la base de datos, incluyendo las nuevas tablas que reflejen las modificaciones.
-APIs en Django: Se evaluó la posibilidad de modificar las APIs previamente desarrolladas en Django para responder a los nuevos requerimientos de la aplicación móvil. Las modificaciones se realizarán solo si es necesario.
+**_Revisión de los Requerimientos_**
+*** Backend:
+- Modelo Relacional: Se discutió la necesidad de revisar el modelo relacional de la base de datos, haciendo ajustes si es necesario.
+- APIs en Django: Se evaluó la posibilidad de modificar las APIs previamente desarrolladas en Django para responder a los nuevos requerimientos de la aplicación móvil. Las modificaciones se realizarán solo si es necesario.
 
 ### Review
 
