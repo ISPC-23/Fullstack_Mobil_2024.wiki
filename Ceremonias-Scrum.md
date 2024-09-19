@@ -63,17 +63,9 @@
 
 - Definición de Sprint Backlog: En función a las prioridades establecidas en las historias de usuarios y los tiempos pautados para la entrega del incremento, se conforma el Sprint Backlog
 
-Backend:
-
-- Modelo Relacional: Se discutió la necesidad de revisar el modelo relacional de la base de datos, haciendo ajustes si es necesario.
-
-- APIs en Django: Se evaluó la posibilidad de modificar las APIs previamente desarrolladas en Django para responder a los nuevos requerimientos de la aplicación móvil. Las modificaciones se realizarán solo si es necesario.
-
-*Frontend:*
-
 - Diseño de Activities: En función a las Historias de Usuarios, se definen las Activities que se deberán diseñar.
 
-- Navegabilidad: El equipo acuerda las secuencias de navegación ente las Activities para una optima experiencia de usuario.
+- Navegabilidad: El equipo acuerda las secuencias de navegación ente las Activities para una óptima experiencia de usuario.
  
 **_Testing de aplicación_**
 
@@ -89,7 +81,7 @@ Backend:
 
 **_Distribución de tareas_**
 
-- Se distrubuyen las tareas entre los integrantes del equipo y se comparte el conocimientos sobre lo aprendido a lo largo del proyecto.
+- Se distribuyen las tareas entre los integrantes del equipo y se comparte el conocimientos sobre lo aprendido a lo largo del proyecto.
 
 ### Review
 
@@ -97,7 +89,21 @@ Backend:
 
 **_Participa el total de los integrantes_**
 
-***
+**_Revisión de los Requerimientos_**
+- Sprint Backlog: Las tareas fueron asignadas según los tiempos estimados para cumplir con la entrega del incremento. Las actividades quedaron definidas, asegurando que se enfoque en los puntos críticos del proyecto.
+
+- Diseño de Activities: El equipo analizó las Activities basadas en las historias de usuario. Se revisó el proyecto para que cada miembro entienda la estructura y el objetivo de cada pantalla, pero se propuso realizar revisiones durante el sprint para garantizar que el diseño cumple con las expectativas.
+
+- Navegabilidad: Se logran las secuencias de navegación entre las Activities para asegurar una experiencia de usuario fluida y consistente. Sin embargo, se sugirió realizar pruebas de usabilidad a medida que se avance en el diseño.
+
+**_Testing de la Aplicación_**
+- Casos de Prueba: Cada miembro del equipo planificó dos casos de prueba basados en los criterios de aceptación de las historias de usuario. Estos se documentaron en la plantilla Test Case. Se resaltó la importancia de cubrir todos los aspectos funcionales clave de la aplicación.
+
+Registro de Testing:
+Se implementó la columna de Testing en el tablero de Kanban para registrar el progreso de los casos de prueba, bugs encontrados y las soluciones aplicadas. Este sistema ayuda a visualizar el avance y mantener la transparencia en el estado del testing.
+
+**_Ciberseguridad_**
+- Plan de Seguridad: El equipo desarrolló un plan de seguridad detallado, basado en buenas prácticas. Cada política de seguridad se fundamenta para justificar cómo prevenir ataques o vulnerabilidades específicas.
 
 ### Retrospective
 
