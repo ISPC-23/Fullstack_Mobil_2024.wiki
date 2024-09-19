@@ -4,7 +4,7 @@
 
 ### Planning
 
-**_Fecha_**: 27/08/2024
+**_Fecha_**: 20/08/2024
 
 **_Participa el total de los integrantes_**
 
@@ -27,7 +27,7 @@
 
 ### Review
 
-**_Fecha_**: xx/xx/xxxx
+**_Fecha_**: 27/08/2024
 
 **_Participa el total de los integrantes_**
 
@@ -42,7 +42,7 @@
 
 ### Retrospective
 
-**_Fecha_**: xx/xx/xxxx
+**_Fecha_**: 29/08/2024
 
 **_Participa el total de los integrantes_**
 
@@ -55,7 +55,7 @@
 
 ### Planning
 
-**_Fecha_**: 27/08/2024
+**_Fecha_**: 30/08/2024
 
 **_Participa el total de los integrantes_**
 
@@ -64,7 +64,7 @@
 
 ### Review
 
-**_Fecha_**: xx/xx/xxxx
+**_Fecha_**: 17/08/2024
 
 **_Participa el total de los integrantes_**
 
