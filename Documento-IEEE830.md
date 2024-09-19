@@ -315,3 +315,9 @@ https://docs.google.com/spreadsheets/d/1eZyrNyid9IYC4XNdslFosN1I9vQATA-b/edit?us
     </tr>
   </tbody>
 <table>
+
+***
+
+# Navegabilidad
+
+![navegabilidad](https://github.com/user-attachments/assets/a015d503-896d-4abe-bda9-24800407577b)
