@@ -61,9 +61,35 @@
 
 **_Revisión de los Requerimientos_**
 
-**_Backend:_**
+- Definición de Sprint Backlog: En función a las prioridades establecidas en las historias de usuarios y los tiempos pautados para la entrega del incremento, se conforma el Sprint Backlog
+
+Backend:
+
 - Modelo Relacional: Se discutió la necesidad de revisar el modelo relacional de la base de datos, haciendo ajustes si es necesario.
+
 - APIs en Django: Se evaluó la posibilidad de modificar las APIs previamente desarrolladas en Django para responder a los nuevos requerimientos de la aplicación móvil. Las modificaciones se realizarán solo si es necesario.
+
+*Frontend:*
+
+- Diseño de Activities: En función a las Historias de Usuarios, se definen las Activities que se deberán diseñar.
+
+- Navegabilidad: El equipo acuerda las secuencias de navegación ente las Activities para una optima experiencia de usuario.
+ 
+**_Testing de aplicación_**
+
+- Casos de Prueba: Cada integrante del equipo planifica dos casos de prueba que se documentarán utilizando la plantilla Test Case, siguiendo los criterios de aceptación de las historias de usuario.
+
+- Registro de Testing: Se creará una nueva columna en Kanban denominada "Testing", donde se registrarán los Bugs, casos de prueba, y soluciones.
+ 
+**_Ciberseguridad_**
+
+- Plan de Seguridad: El equipo diseñará un plan de seguridad que detalle las políticas a implementar, fundamentado en buenas prácticas. Cada política se debe justificar con base en las vulnerabilidades o ataques que previenen.
+
+- Autenticación: Se evaluarán dos opciones para la autenticación (Auth0 o JWT) y se fundamentará la elección en función de las necesidades del proyecto.
+
+**_Distribución de tareas_**
+
+- Se distrubuyen las tareas entre los integrantes del equipo y se comparte el conocimientos sobre lo aprendido a lo largo del proyecto.
 
 ### Review
 
