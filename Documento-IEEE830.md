@@ -326,12 +326,12 @@ https://docs.google.com/spreadsheets/d/1eZyrNyid9IYC4XNdslFosN1I9vQATA-b/edit?us
 
 ## Screens de activities
 
-![Productos](https://github.com/user-attachments/assets/75e15b88-0d10-4d77-bcda-8243eeb60a74)
+<img src="https://github.com/user-attachments/assets/75e15b88-0d10-4d77-bcda-8243eeb60a74" alt="Productos" width="200"/>
 
-![Detalle_Producto](https://github.com/user-attachments/assets/6c40253b-9cc5-498a-ab7e-5d2dc934c1bd)
+<img src="https://github.com/user-attachments/assets/6c40253b-9cc5-498a-ab7e-5d2dc934c1bd" alt="Detalle_Producto" width="200"/>
 
-![Login](https://github.com/user-attachments/assets/efd5cc19-9f99-401c-a6a6-421d4ecee653)
+<img src="https://github.com/user-attachments/assets/efd5cc19-9f99-401c-a6a6-421d4ecee653" alt="Login" width="200"/>
 
-![Registrate](https://github.com/user-attachments/assets/835db773-dd41-4414-88e0-3916270ae50d)
+<img src="https://github.com/user-attachments/assets/835db773-dd41-4414-88e0-3916270ae50d" alt="Registrate" width="200"/>
 
-![Contacto](https://github.com/user-attachments/assets/87677745-a2cf-4cf7-8ae6-989d296eb728)
+<img src="https://github.com/user-attachments/assets/87677745-a2cf-4cf7-8ae6-989d296eb728" alt="Contacto" width="200"/>
