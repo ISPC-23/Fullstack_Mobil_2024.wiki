@@ -16,7 +16,7 @@
 
 - Planificación del Proyecto: El Scrum Master coordina al equipo y acuerda la distribución de tareas. Se realiza la planificación para cumplir con los objetivos del sprint de manera eficiente y efectiva. 
 
-- Calendarización y Plazos: Se establece un calendario para cada sprint, considerando que los plazos pueden ajustarse a medida que el proyecto progresa. Se emplean herramientas de gestión de proyectos (Trello), junto con diagramas de Gantt, para establecer y monitorear los plazos de cada sprint.
+- Calendarización y Plazos: Se establece un calendario para cada sprint, considerando que los plazos pueden ajustarse a medida que el proyecto progresa. Se emplean herramientas de gestión de proyectos (Trello) para establecer y monitorear los plazos de cada sprint.
 
 - Establecimiento del Sprint Backlog: El equipo Scrum define el trabajo específico que se llevará a cabo durante cada sprint y se establece el sprint backlog correspondiente, después de sesiones de refinamiento de las historias de usuario seleccionadas.
 
