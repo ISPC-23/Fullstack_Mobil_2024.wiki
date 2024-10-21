@@ -76,3 +76,8 @@ En el futuro, si se requiere una solución más robusta de gestión de usuarios 
 ---
 
 Este documento será revisado y actualizado periódicamente para garantizar su adecuación a la normativa vigente en cuanto a la protección de datos y la seguridad de la información.
+
+## 3. Video Demostracion Autenticacion y Autorizacion
+En el siguiente link se muestra un breve video de nuestra politica de Autenticacion, Autorizacion y Ciberseguridad
+
+https://youtu.be/exmNKSVsaRw
