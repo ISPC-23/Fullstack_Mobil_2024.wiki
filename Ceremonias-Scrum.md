@@ -85,7 +85,7 @@
 
 ### Review
 
-**_Fecha_**: 17/08/2024
+**_Fecha_**: 17/09/2024
 
 **_Participa el total de los integrantes_**
 
@@ -107,6 +107,92 @@ Se implementó la columna de Testing en el tablero de Kanban para registrar el p
 
 ### Retrospective
 
-**_Fecha_**: xx/xx/xxxx
+**_Fecha_**: 20/09/2024
 
 **_Participa el total de los integrantes_**
+
+- **Lo que funcionó bien**:
+  - La comunicación y colaboración del equipo mejoró en comparación con el Sprint anterior, con una distribución más efectiva de las tareas.
+  - El tablero Kanban en GitHub nos permite una mejor gestión de los casos de prueba y el registro de bugs.
+  - Se completó el plan de seguridad con una fundamentación clara de cada política de ciberseguridad.
+
+- **Lo que no funcionó bien**:
+  - Hubo dificultades el alcance de hasta donde poder testear, hasta que pudimos consultarlo en clase nos atrasó la entrega.
+  - Por una mala definición del `.gitignore` trabajamos con distintas versiones de gradle, por lo que hasta que ajustamos eso tuvimos muchos mal funcionamientos.
+  - Algunos integrantes del equipo tuvieron problemas personales y pudieron aportar a último momento su incremento en el producto, lo que atrasó al resto. 
+
+- **Mejoras propuestas**:
+  - Consulta en clase (aprovechando que los integrantes estamos en ambas comisiones) para despejar las dudas rápido.
+  - Aprovechar que el siguiente sprint es más extenso y terminar lo más pronto posible el código
+  - Mejorar la comunicación y pedir ayuda a los demás compañeros.
+
+*******
+
+## Sprint 2
+
+### Planning
+
+**Fecha**: 25/09/2024  
+**Participantes**: Todo el equipo
+
+1. **Revisión del incremento para este sprint**:
+   - Se definió el Sprint Backlog enfocado en la finalización de la APP con conexión a la base de datos remota mediante la API REST en Django.
+   - Todos los miembros del equipo seleccionamos tareas relacionadas con el desarrollo de funcionalidades CRUD para productos y usuarios, y se aseguró la implementación de validaciones en las solicitudes y respuestas de la API.
+
+2. **Desarrollo**:
+   - Cada integrante se encargará de desarrollar y probar una parte del CRUD de la aplicación. Se designaron responsables para asegurar que las operaciones Crear, Leer, Actualizar y Eliminar se implementen correctamente.
+   - Se cambiarán algunas activities por fragments, aprovechándonos de la ventaja de usar los mismos.
+
+3. **Testing**:
+   - Se trabajará sobre los tests aplicando las correcciones que nos realizaron los profesores sobre lo realizado en el sprint 1.
+   - Además de test funcionales, cada integrante realizará un test que aplique a la política de seguridad. 
+
+4. **Ciberseguridad**:
+   - Se repasó el método de autenticación, el cual estaba correctamente logrado con Knox y JSON Web Token desde el cuatrimestre pasado, el cual había quedado 100% funcional.
+   - Se realizará el video con la demostración de la política de seguridad en lo que respecta a autenticación y autorización
+
+5. **Distribución de Tareas**:
+   - El equipo distribuyó las tareas de desarrollo, pruebas y documentación. Cada miembro asumió la responsabilidad de actualizar las evidencias en el apartado correspondiente en la wiki.
+
+---
+
+### Review
+
+**Fecha**: 22/10/2024  
+**Participantes**: Todo el equipo
+
+1. **Desarrollo**:
+   - La APP fue desarrollada e implementada con todas las funcionalidades CRUD necesarias para la interacción con la base de datos.
+   - Se completó la implementación de medidas de seguridad y validaciones en las solicitudes y respuestas de la API, asegurando la integridad de los datos.
+
+2. **Testing**:
+   - Los casos de prueba planificados fueron ejecutados correctamente, documentándose las evidencias en la planilla compartida.
+   - Se automatizaron pruebas con Appium para validar las interacciones en la versión móvil de la APP.
+
+3. **Ciberseguridad**:
+   - Se revisa la política, su documentación y se verifica ok el cumplimiento de la misma
+
+4. **Documentación**:
+   - El proyecto fue actualizado en GitHub, incluyendo el archivo .apk y la documentación completa. El equipo entregó una versión estable para su revisión final.
+   - Se grabó un video grupal que muestra todas las funcionalidades de la aplicación y su funcionamiento.
+
+---
+
+### Retrospective
+
+**Fecha**: 23/10/2024  
+**Participantes**: Todo el equipo
+
+- **Lo que funcionó bien**:
+  - El equipo completó con éxito la integración del código mobile con la API rest del cuatrimestre pasado.
+  - Las medidas de seguridad implementadas fueron eficaces y se respetaron las mejores prácticas en la validación de datos.
+  - La automatización de pruebas permitió reducir errores manuales y aumentó la eficiencia en la validación de la APP.
+
+- **Lo que no funcionó bien**:
+  - Hubo retrasos en la parte final de testing debido a dificultades en la configuración de Appium para pruebas móviles.
+  - En el medio del sprint, Android Studio recibió una actualización y la herramienta nos obligó a actualizar, de lo contrario no compilaba correctamente. Hasta que el 100% del equipo pudo hacerlo se generaron pequeñas demoras poco significativas.
+
+- **Mejoras propuestas**:
+  - **Mejor planificación de las pruebas**: Aumentar el tiempo asignado a la configuración de herramientas de testing como Appium al inicio del sprint, especialmente en las primeras pruebas de automatización, para evitar retrasos en la etapa final de validación.
+  - **Reforzar la comunicación durante eventos inesperados**: Mejorar la comunicación inmediata dentro del equipo cuando surjan problemas técnicos o cambios inesperados en las herramientas, para asegurarse de que todos los miembros estén al tanto y puedan colaborar en soluciones rápidas.
+  - **Mejora en la asignación de pruebas automatizadas**: Repartir las responsabilidades de configuración y ejecución de pruebas automatizadas entre más miembros del equipo para evitar la sobrecarga en algunos integrantes y garantizar que todos puedan familiarizarse con las herramientas utilizadas.
