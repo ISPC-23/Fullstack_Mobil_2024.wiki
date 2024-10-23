@@ -4,20 +4,20 @@
 
 El test se realizo desde un celular, conectado a modo desarrollador. La aplicación utilizada para este test fue la aplicación de andorid que se descargo desde Play Store (Prueba de Accesibilidad).
 Se realizo la prueba en las pantallas de:
-    * Inicio de sesión
-    * Nuestros productos
-    * Detalle del producto
-    * Items del Menú
-    * Contacto
-    * Carrito de compras
-    * Cierre de sesión
+* Inicio de sesión
+* Nuestros productos
+* Detalle del producto
+* Items del Menú
+* Contacto
+* Carrito de compras
+* Cierre de sesión
 
 **Criterios de Accesibilidad**
 
 De acuerdo a la WCAG 2.1 nuestra app cumple con los siguientes estandares:
-    * Perceptible: El contenido puede percibirse claramente
-    * Comprensible: El contenido es legible y claro para todas las personas
-    * Operable: Los usuarios pueden operar el contenido por teclado o por voz, ya que el contenido es claro. 
+* Perceptible: El contenido puede percibirse claramente
+* Comprensible: El contenido es legible y claro para todas las personas
+* Operable: Los usuarios pueden operar el contenido por teclado o por voz, ya que el contenido es claro. 
 
 **Resultados**
 
