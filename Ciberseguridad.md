@@ -22,12 +22,8 @@ Establecer medidas y procedimientos de seguridad para proteger los datos de los 
 - **Gestión de Sesiones Segura:**  
   Implementar sesiones con tiempos de expiración definidos y regeneración de tokens al autenticarse. Esto previene el **hijacking** de sesiones y reduce la ventana de oportunidad de un atacante.
 
--**Botón de Arrepentimiento:**
- En Tienda Full, estamos comprometidos con brindar la mejor experiencia de compra a nuestros clientes. Es por ello que hemos implementado el botón de arrepentimiento en nuestra aplicación.
-Este mecanismo no solo cumple con la normativa vigente, sino que también:
-Fortalece la confianza del cliente, al otorgar un plazo para reconsiderar la compra, demostramos transparencia y respeto por las decisiones de nuestros usuarios.
-Consideramos que un cliente satisfecho es más propenso a realizar futuras compras. Al facilitar el proceso de devolución, evitamos situaciones de insatisfacción que podrían llevar a la pérdida de clientes. Evitamos además, las compras fraudulentas (Generadas por estafas virtuales).
-Estamos convencidos de que el botón de arrepentimiento es una herramienta valiosa que beneficia tanto a nuestros clientes como a nuestro negocio.
+- **Botón de Arrepentimiento:**  
+  En Tienda Full, estamos comprometidos con brindar la mejor experiencia de compra a nuestros clientes. Es por ello que hemos implementado el botón de arrepentimiento en nuestra aplicación. Este mecanismo no solo cumple con la normativa vigente, sino que también: Fortalece la confianza del cliente, al otorgar un plazo para reconsiderar la compra, demostramos transparencia y respeto por las decisiones de nuestros usuarios. Consideramos que un cliente satisfecho es más propenso a realizar futuras compras. Al facilitar el proceso de devolución, evitamos situaciones de insatisfacción que podrían llevar a la pérdida de clientes. Evitamos además, las compras fraudulentas (Generadas por estafas virtuales). Estamos convencidos de que el botón de arrepentimiento es una herramienta valiosa que beneficia tanto a nuestros clientes como a nuestro negocio.
 
 ### **1.3 Acceso a Datos Personales y Medidas de Seguridad**
 
