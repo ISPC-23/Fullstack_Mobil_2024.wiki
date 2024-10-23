@@ -112,7 +112,41 @@ Descripción: Implementar un mecanismo de devolución de compras para cumplir co
 * Frecuencia de Revisión: Revisión trimestral de las políticas de devolución y auditoría de las transacciones fraudulentas anualmente.
 * Responsables: Castillo Fernanda, Cabrera Veronica Soledad
 
-## 4. Video Demostracion Autenticacion y Autorizacion
+## 4. Interrelación Ciberseguridad y Proyecto Tienda Full
+
+A continación presentamos la relación entre los Requerimientos Funcionales y las Políticas de Seguridad sugeridas, incluyendo las que los usuarios no solicitan directamente, pero que deben implementarse como buenas prácticas de ciberseguridad:
+
+### 4.1. Registro de Usuario
+Política de Contraseñas Fuertes: Aunque los usuarios solo solicitarán registrarse, se debe implementar una política de contraseñas fuertes (mínimo de 8 caracteres, con mezcla de letras, números y símbolos). Esto reduce la posibilidad de ataques de fuerza bruta.
+Almacenamiento Seguro de Contraseñas: Implementar hashing seguro para contraseñas en la base de datos utilizando algoritmos como bcrypt o Argon2. Esto no es solicitado explícitamente por el usuario, pero es fundamental como buena práctica de ciberseguridad.
+
+### 4.2. Inicio de Sesión
+Gestión de Sesiones Segura: El sistema debería implementar sesiones seguras con expiración automática. Esto no es solicitado por los usuarios, pero previene el secuestro de sesiones y el acceso no autorizado.
+Autenticación de Dos Factores (2FA): Los usuarios solicitan esta funcionalidad, lo cual eleva el nivel de seguridad en el inicio de sesión.
+Bloqueo de Usuario tras 3 Intentos Fallidos: Se debe acompañar esta medida con un sistema de alertas para que el usuario sea notificado del bloqueo. Aunque solicitado por el usuario, es crucial reforzarlo con monitoreo adicional.
+
+### 4.3. Navegación por el Catálogo
+Cifrado de Datos (HTTPS): Todas las interacciones con el servidor deben estar protegidas mediante HTTPS, incluso cuando no se transmiten datos sensibles. Esto asegura que no se puedan interceptar datos entre cliente y servidor, aunque los usuarios no lo soliciten explícitamente.
+
+### 4.4. Visualización de Detalles del Producto
+Protección contra Ataques de Inyección (SQLi/XSS): Es necesario sanitizar todas las entradas de usuario para evitar ataques de inyección de código (SQLi, XSS) que comprometan los detalles de productos. Los usuarios no solicitan esta protección directamente, pero es esencial para evitar manipulaciones maliciosas.
+
+### 4.5. Gestión del Carrito de Compras
+Protección contra Ataques de Manipulación de Precios: Asegurarse de que los precios y cantidades no se puedan modificar de manera maliciosa en el lado del cliente (por ejemplo, mediante interceptación de datos). Aunque no se pide explícitamente, se debe implementar para prevenir fraudes.
+
+### 4.6. Generación de Pedidos
+Botón de Arrepentimiento: Ofrecer un botón que permita cancelar la compra antes de que esta se finalice. Aunque se considere una política de atención al cliente, también es una buena práctica en ciberseguridad, al prevenir posibles transacciones fraudulentas.
+
+### 4.7. Seguridad
+Cifrado de Datos (HTTPS): Solicitado para la transmisión segura de datos sensibles, como contraseñas y detalles de pago.
+Almacenamiento Seguro de Datos: Además de contraseñas, los detalles sensibles como los datos personales deben estar protegidos en la base de datos. Esto no es solicitado por el usuario, pero es necesario como una buena práctica.
+
+### 4.8. Interfaz de Usuario
+Verificación de Formatos de Entrada: Además de ofrecer una interfaz intuitiva, se deben validar correctamente los formatos de datos introducidos por el usuario (como números de teléfono o correos electrónicos) para evitar el ingreso de datos maliciosos. Aunque esto es parte del registro y el inicio de sesión, la validación robusta es una práctica de seguridad clave.
+Estas prácticas deben implementarse independientemente de si el usuario las solicita o no, ya que protegen tanto la aplicación como los datos sensibles de los usuarios frente a posibles amenazas y vulnerabilidades.
+
+
+## 5. Video Demostracion Autenticacion y Autorizacion
 En el siguiente link se muestra un breve video de nuestra politica de Autenticacion, Autorizacion y Ciberseguridad
 
 https://youtu.be/exmNKSVsaRw
