@@ -215,15 +215,15 @@ El sistema "Tienda Full" será un producto diseñado para operar entorno nativo/
 
 1. **Registro de Usuario**:
    - El sistema permitirá a los nuevos usuarios registrarse proporcionando información básica como nombre, correo electrónico y contraseña.
-   - El sistema enviará un correo electrónico de confirmación al usuario después de completar el registro.
+   - El sistema contará con una verificación de formato de datos (longitud de contraseña, formato celular, dni, etc).
 
 2. **Inicio de Sesión**:
    - Los usuarios registrados podrán iniciar sesión en la aplicación utilizando su correo electrónico y contraseña.
    - El sistema ofrecerá una opción para recuperar contraseñas en caso de que los usuarios las olviden.
+   - En caso de intentar acceder 3 veces de forma errónea, el sistema bloqueará el usuario.
 
 3. **Navegación por el Catálogo**:
-   - Los usuarios podrán navegar por el catálogo de productos, que incluirá bicicletas y accesorios.
-   - El catálogo deberá incluir filtros para buscar productos por categoría, precio y popularidad.
+   - Los usuarios podrán navegar por el catálogo de productos, que incluirá sólamente bicicletas.
 
 4. **Visualización de Detalles del Producto**:
    - Al seleccionar un producto, los usuarios podrán ver detalles completos, incluyendo fotos, descripciones, precios y especificaciones.
@@ -234,22 +234,15 @@ El sistema "Tienda Full" será un producto diseñado para operar entorno nativo/
 
 6. **Generación de Pedidos**:
    - Los usuarios podrán finalizar la compra generando un pedido a partir de los productos en su carrito.
-   - El sistema proporcionará una confirmación del pedido, incluyendo un número de seguimiento y un resumen de la compra.
 
-7. **Gestión de Pedidos**:
-   - Los usuarios podrán ver un historial de pedidos realizados y el estado actual de cada uno (por ejemplo, pendiente, enviado, entregado).
-   - Los usuarios recibirán notificaciones sobre el estado de sus pedidos a través de la aplicación y por correo electrónico.
-
-8. **Seguridad**:
+7. **Seguridad**:
    - El sistema implementará autenticación de dos factores (2FA) para aumentar la seguridad en el inicio de sesión de los usuarios.
    - Todos los datos sensibles se transmitirán de forma segura utilizando HTTPS.
 
-9. **Interfaz de Usuario**:
+8. **Interfaz de Usuario**:
    - La aplicación deberá ofrecer una interfaz intuitiva que facilite la navegación y la compra de productos.
-   - El diseño debe ser responsivo, adaptándose a diferentes tamaños de pantalla y resoluciones.
+   - El diseño debe ser adaptable a diferentes tamaños de pantalla, resoluciones y posiciones (landscape y portrait).
 
-10. **Soporte Multilenguaje**:
-    - El sistema ofrecerá soporte para múltiples idiomas (por ejemplo, español e inglés), permitiendo a los usuarios elegir su idioma preferido al registrarse.
 
 ### 3.2 Requisitos No Funcionales
 
@@ -263,8 +256,8 @@ El sistema "Tienda Full" será un producto diseñado para operar entorno nativo/
    - **Protección contra ataques**: El sistema debe ser resistente a ataques comunes como inyecciones SQL, XSS (Cross-Site Scripting), y CSRF (Cross-Site Request Forgery).
 
 3. **Usabilidad**:
-   - **Interfaz intuitiva**: La interfaz de usuario debe ser intuitiva y fácil de usar, con un diseño adaptado a dispositivos móviles.
-   - **Accesibilidad**: La aplicación debe cumplir con las pautas de accesibilidad para garantizar su uso por personas con discapacidades.
+   - **Interfaz intuitiva**: La interfaz de usuario debe ser intuitiva y fácil de usar, con un diseño nativo a dispositivos móviles.
+   - **Accesibilidad**: La aplicación debe cumplir con las pautas de accesibilidad para garantizar su uso por personas con capacidades diferentes.
 
 4. **Compatibilidad**:
    - **Sistemas Operativos**: La aplicación es compatible con Android versión 5.0 y superiores.
