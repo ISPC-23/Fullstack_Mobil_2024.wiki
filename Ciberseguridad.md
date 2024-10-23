@@ -82,7 +82,7 @@ Este documento será revisado y actualizado periódicamente para garantizar su a
 
 ## 3. A continuación detallamos las posibles vulnerabilidades en las políticas de seguridad implementadas en la app de tienda de bicicletas online y cómo solucionarlas:
 
-### **3.1 Cifrado de Datos (HTTPS)
+### 3.1 Cifrado de Datos (HTTPS)
 Vulnerabilidad: Aunque el uso de HTTPS protege contra ataques de Man-in-the-Middle (MITM), si no se implementa correctamente (por ejemplo, con certificados caducados o mal configurados), los datos podrían quedar expuestos.
 
 Solución:
@@ -94,7 +94,7 @@ Responsable: Barletta Fernando, Cabrera Veronica Soledad
 
 Frecuencia: Implementación inicial, luego cada 3-6 meses
 
-### **3.2. Almacenamiento Seguro de Contraseñas (Hashing)
+### 3.2. Almacenamiento Seguro de Contraseñas (Hashing)
 Vulnerabilidad: El hashing de contraseñas es efectivo, pero si el algoritmo de hashing es débil o no se utilizan sal (salt) y funciones de derivación de clave adecuadas, las contraseñas pueden ser vulnerables a ataques de fuerza bruta o de rainbow tables.
 
 Solución:
@@ -105,7 +105,7 @@ Responsable: Krenn Federico, Liendo Germán
 
 Frecuencia: Implementación inicial (Configurar hashing seguro en el desarrollo de la aplicación), y luego cada 12 meses.
 
-### **3.3. Política de Contraseñas Fuertes
+### 3.3. Política de Contraseñas Fuertes
 Vulnerabilidad: La política de contraseñas fuertes puede no ser suficiente si los usuarios reutilizan contraseñas o si las contraseñas aún son vulnerables a ataques offline.
 
 Solución:
@@ -117,7 +117,7 @@ Responsable: Castillo Fernanda, Blasiche Andrés
 
 Frecuencia: Monitoreo continuo con reportes automáticos diarios de intentos de inicio de sesión sospechosos
 
-### **3.4. Protección contra Ataques de Inyección (SQLi/XSS)
+### 3.4. Protección contra Ataques de Inyección (SQLi/XSS)
 Vulnerabilidad: Si se permite el ingreso de datos no validados, tu app sigue siendo vulnerable a ataques de inyección SQL y cross-site scripting (XSS).
 
 Solución:
@@ -128,7 +128,7 @@ Responsable: Castillo Fernanda, Krenn Federico
 
 Frecuencia: Cada 6-12 meses o tras cambios significativos en el código.
 
-### **3.5. Gestión de Sesiones Segura
+### 3.5. Gestión de Sesiones Segura
 Vulnerabilidad: Las sesiones pueden ser vulnerables a ataques como el hijacking si los tokens no son suficientemente seguros o no se invalidan adecuadamente tras el cierre de sesión.
 
 Solución:
@@ -140,7 +140,7 @@ Responsable: Liendo Germán, Beltramone Mateo
 
 Frecuencia: Revisiones de seguridad de tokens y cookies cada 6 meses.
 
-### **3.6. Botón de Arrepentimiento
+### 3.6. Botón de Arrepentimiento
 Vulnerabilidad: Si este mecanismo no está adecuadamente protegido, podría ser objeto de abuso por parte de usuarios malintencionados para realizar devoluciones fraudulentas o repetidas.
 
 Solución:
