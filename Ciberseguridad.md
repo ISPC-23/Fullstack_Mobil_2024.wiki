@@ -80,7 +80,80 @@ En el futuro, si se requiere una solución más robusta de gestión de usuarios 
 
 Este documento será revisado y actualizado periódicamente para garantizar su adecuación a la normativa vigente en cuanto a la protección de datos y la seguridad de la información.
 
-## 3. Video Demostracion Autenticacion y Autorizacion
+## 3 A continuación detallamos las posibles vulnerabilidades en las políticas de seguridad implementadas en la app de tienda de bicicletas online y cómo solucionarlas:
+
+1. Cifrado de Datos (HTTPS)
+Vulnerabilidad: Aunque el uso de HTTPS protege contra ataques de Man-in-the-Middle (MITM), si no se implementa correctamente (por ejemplo, con certificados caducados o mal configurados), los datos podrían quedar expuestos.
+
+Solución:
+Utiliza certificados SSL/TLS válidos emitidos por autoridades de confianza.
+Configura el servidor para usar solo versiones seguras de TLS (TLS 1.2 o superior).
+Habilita HTTP Strict Transport Security (HSTS) para asegurar que las conexiones sean siempre a través de HTTPS.
+
+Responsable: Barletta Fernando, Cabrera Veronica Soledad
+
+Frecuencia: Implementación inicial, luego cada 3-6 meses
+
+2. Almacenamiento Seguro de Contraseñas (Hashing)
+Vulnerabilidad: El hashing de contraseñas es efectivo, pero si el algoritmo de hashing es débil o no se utilizan sal (salt) y funciones de derivación de clave adecuadas, las contraseñas pueden ser vulnerables a ataques de fuerza bruta o de rainbow tables.
+
+Solución:
+Utiliza algoritmos de hashing seguros como bcrypt, Argon2 o PBKDF2, con sal y rondas de hash suficientes.
+Implementa una política para actualizar los hashes de las contraseñas si cambian las mejores prácticas (re-hashing).
+
+Responsable: Krenn Federico, Liendo Germán
+
+Frecuencia: Implementación inicial (Configurar hashing seguro en el desarrollo de la aplicación), y luego cada 12 meses.
+
+3. Política de Contraseñas Fuertes
+Vulnerabilidad: La política de contraseñas fuertes puede no ser suficiente si los usuarios reutilizan contraseñas o si las contraseñas aún son vulnerables a ataques offline.
+
+Solución:
+Implementa autenticación multifactor (MFA) para agregar una capa adicional de seguridad.
+Realiza auditorías periódicas de las contraseñas para detectar aquellas que puedan haber sido comprometidas en otras plataformas.
+Limita los intentos de inicio de sesión para prevenir ataques de fuerza bruta.
+
+Responsable: Castillo Fernanda, Blasiche Andrés
+
+Frecuencia: Monitoreo continuo con reportes automáticos diarios de intentos de inicio de sesión sospechosos
+
+4. Protección contra Ataques de Inyección (SQLi/XSS)
+Vulnerabilidad: Si se permite el ingreso de datos no validados, tu app sigue siendo vulnerable a ataques de inyección SQL y cross-site scripting (XSS).
+
+Solución:
+SQLi: Utiliza siempre consultas preparadas o el ORM de Django para evitar la inyección SQL.
+XSS: Escapa correctamente las entradas de usuario al mostrarlas en el frontend y utiliza cabeceras de seguridad como Content Security Policy (CSP) para prevenir la ejecución de scripts maliciosos.
+
+Responsable: Castillo Fernanda, Krenn Federico
+
+Frecuencia: Cada 6-12 meses o tras cambios significativos en el código.
+
+5. Gestión de Sesiones Segura
+Vulnerabilidad: Las sesiones pueden ser vulnerables a ataques como el hijacking si los tokens no son suficientemente seguros o no se invalidan adecuadamente tras el cierre de sesión.
+
+Solución:
+Usa tokens de sesión que sean difíciles de adivinar (como JWT con cifrado y firmas seguras).
+Regenera los tokens de sesión después de cada autenticación.
+Asegura que las cookies de sesión tengan las flags HttpOnly y Secure, y que las sesiones expiren tras un período de inactividad.
+
+Responsable: Liendo Germán, Beltramone Mateo
+
+Frecuencia: Revisiones de seguridad de tokens y cookies cada 6 meses.
+
+6. Botón de Arrepentimiento
+Vulnerabilidad: Si este mecanismo no está adecuadamente protegido, podría ser objeto de abuso por parte de usuarios malintencionados para realizar devoluciones fraudulentas o repetidas.
+
+Solución:
+Limita el uso del botón de arrepentimiento a un período específico y a ciertos criterios claramente definidos.
+Implementa un sistema de verificación antes de permitir la cancelación o devolución, como el uso de token de confirmación o validaciones adicionales de identidad.
+Lleva un registro detallado de todas las solicitudes de devolución y evalúa patrones sospechosos.
+Estas soluciones, combinadas con auditorías regulares de seguridad y prácticas de desarrollo seguras, te ayudarán a minimizar el riesgo de vulnerabilidades en tu aplicación.
+
+Responsable: Barletta Fernando, Gillini Emiliano
+
+Frecuencia: Auditoría de uso del botón de arrepentimiento cada 3-6 meses.
+
+## 4. Video Demostracion Autenticacion y Autorizacion
 En el siguiente link se muestra un breve video de nuestra politica de Autenticacion, Autorizacion y Ciberseguridad
 
 https://youtu.be/exmNKSVsaRw
