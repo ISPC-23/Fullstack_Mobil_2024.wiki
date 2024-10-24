@@ -6,6 +6,15 @@ Proyecto: Aplicación mobile de E-commerce para bicicletería "Tienda Full"
 
 ***
 
+## Feria de ciencias
+
+Se anexa documentación para la semana TIC
+
+[Documentación Semana TIC - Feria Ciencias 2024](https://github.com/user-attachments/files/17499615/Documentacion.Semana.TIC.-.Feria.Ciencias.2024.pdf)
+
+
+***
+
 ## Ficha del documento
 
 |  Fecha  | Revisión | Autor | Verificado dep. Calidad |
