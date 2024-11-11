@@ -377,3 +377,7 @@ https://docs.google.com/spreadsheets/d/1eZyrNyid9IYC4XNdslFosN1I9vQATA-b/edit?us
 <img src="https://github.com/user-attachments/assets/835db773-dd41-4414-88e0-3916270ae50d" alt="Registrate" width="200"/>
 
 <img src="https://github.com/user-attachments/assets/87677745-a2cf-4cf7-8ae6-989d296eb728" alt="Contacto" width="200"/>
+
+## Video funcional de la aplicación
+
+https://www.youtube.com/watch?v=ZiOPJqgwPFM
