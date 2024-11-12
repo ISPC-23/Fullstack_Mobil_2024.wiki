@@ -30,7 +30,7 @@ Evidencias: Capturas de pantalla o logs serán adjuntados donde corresponda para
 
 Cada caso de prueba debe seguir el formato de la siguiente tabla:
 
-ID del Caso, Id de Historia de Ususario, N° Escenario, Título, Descripción, Precondición, Datos de Prueba, Pasos, Resultado Esperado, Estado, Prioridad, Etiqueta, Wvidencia, Responsables, Fecha de ejecución.
+ID del Caso, Id de Historia de Ususario, N° Escenario, Título, Descripción, Precondición, Datos de Prueba, Pasos, Resultado Esperado, Estado, Prioridad, Etiqueta, Evidencia, Responsables, Fecha de ejecución.
 El criterio para pasar a producción será que no haya errores críticos o bloqueantes sin resolver.
 
 ### 6. Criterios de Aceptación
