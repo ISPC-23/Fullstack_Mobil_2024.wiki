@@ -381,3 +381,5 @@ https://docs.google.com/spreadsheets/d/1eZyrNyid9IYC4XNdslFosN1I9vQATA-b/edit?us
 ## Video funcional de la aplicación
 
 https://www.youtube.com/watch?v=ZiOPJqgwPFM
+
+[![Funcionalidad](https://img.youtube.com/vi/ZiOPJqgwPFM/hqdefault.jpg)](https://www.youtube.com/watch?v=ZiOPJqgwPFM)
