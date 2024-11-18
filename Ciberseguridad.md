@@ -122,7 +122,9 @@ Almacenamiento Seguro de Contraseñas: Implementar hashing seguro para contrase�
 
 ### 4.2. Inicio de Sesión
 Gestión de Sesiones Segura: El sistema debería implementar sesiones seguras con expiración automática. Esto no es solicitado por los usuarios, pero previene el secuestro de sesiones y el acceso no autorizado.
+
 Autenticación de Dos Factores (2FA): Los usuarios solicitan esta funcionalidad, lo cual eleva el nivel de seguridad en el inicio de sesión.
+
 Bloqueo de Usuario tras 3 Intentos Fallidos: Se debe acompañar esta medida con un sistema de alertas para que el usuario sea notificado del bloqueo. Aunque solicitado por el usuario, es crucial reforzarlo con monitoreo adicional.
 
 ### 4.3. Navegación por el Catálogo
